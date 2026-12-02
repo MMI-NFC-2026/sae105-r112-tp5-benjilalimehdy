@@ -14,3 +14,13 @@ img[data-full-img] {
     transform: scale(0.1);
   }
 }
+
+dialog#lightbox::backdrop {
+  background: rgb(0 0 0 / 0.8);
+  animation: fade 3s;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
