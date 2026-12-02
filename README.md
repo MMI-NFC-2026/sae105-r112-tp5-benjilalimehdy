@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : Benjilali
+- prénom : Mehdy
+- URL Netlify : https://endearing-crepe-1c514a.netlify.app
 
 # Travail
 
