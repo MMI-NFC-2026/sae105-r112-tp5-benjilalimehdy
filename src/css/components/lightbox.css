@@ -33,3 +33,9 @@ dialog#lightbox::backdrop {
   background: white;
   cursor: pointer;
 }
+
+#lightbox img {
+  display: block;
+  max-width: 90vw;
+  max-height: 85vh;
+}
